@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\bin\Debug\net10.0\KT_Ref.exe
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\bin\Debug\net10.0\KT_Ref.deps.json
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\bin\Debug\net10.0\KT_Ref.runtimeconfig.json
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\bin\Debug\net10.0\KT_Ref.dll
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\bin\Debug\net10.0\KT_Ref.pdb
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.AssemblyInfo.cs
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.dll
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\refint\KT_Ref.dll
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.pdb
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\KT_Ref.genruntimeconfig.cache
+C:\Users\Chatterbox\Documents\LXP_KT6\Task1\obj\Debug\net10.0\ref\KT_Ref.dll
