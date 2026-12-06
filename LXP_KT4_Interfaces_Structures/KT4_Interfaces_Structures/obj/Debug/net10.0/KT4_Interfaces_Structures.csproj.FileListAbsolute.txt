@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\bin\Debug\net10.0\KT4_Interfaces_Structures.exe
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\bin\Debug\net10.0\KT4_Interfaces_Structures.deps.json
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\bin\Debug\net10.0\KT4_Interfaces_Structures.runtimeconfig.json
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\bin\Debug\net10.0\KT4_Interfaces_Structures.dll
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\bin\Debug\net10.0\KT4_Interfaces_Structures.pdb
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.AssemblyInfo.cs
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.dll
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\refint\KT4_Interfaces_Structures.dll
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.pdb
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\KT4_Interfaces_Structures.genruntimeconfig.cache
+C:\Users\Chatterbox\Downloads\KT4_Interfaces_Structures\KT4_Interfaces_Structures\obj\Debug\net10.0\ref\KT4_Interfaces_Structures.dll
