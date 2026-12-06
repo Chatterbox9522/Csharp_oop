@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Final_KT7_C#/1.0.0": {
+        "runtime": {
+          "Final_KT7_C#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Final_KT7_C#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

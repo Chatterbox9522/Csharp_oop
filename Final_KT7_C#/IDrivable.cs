@@ -1,0 +1,4 @@
+interface IDrivable
+{
+    void Drive();
+}

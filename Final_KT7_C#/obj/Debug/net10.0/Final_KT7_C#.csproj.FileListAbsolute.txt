@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Documents\Final_KT7_C#\bin\Debug\net10.0\Final_KT7_C#.exe
+C:\Users\Chatterbox\Documents\Final_KT7_C#\bin\Debug\net10.0\Final_KT7_C#.deps.json
+C:\Users\Chatterbox\Documents\Final_KT7_C#\bin\Debug\net10.0\Final_KT7_C#.runtimeconfig.json
+C:\Users\Chatterbox\Documents\Final_KT7_C#\bin\Debug\net10.0\Final_KT7_C#.dll
+C:\Users\Chatterbox\Documents\Final_KT7_C#\bin\Debug\net10.0\Final_KT7_C#.pdb
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.AssemblyInfo.cs
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.dll
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\refint\Final_KT7_C#.dll
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.pdb
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\Final_KT7_C#.genruntimeconfig.cache
+C:\Users\Chatterbox\Documents\Final_KT7_C#\obj\Debug\net10.0\ref\Final_KT7_C#.dll
