@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\bin\Debug\net10.0\ConsoleApp-KT-oop-2.exe
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\bin\Debug\net10.0\ConsoleApp-KT-oop-2.deps.json
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\bin\Debug\net10.0\ConsoleApp-KT-oop-2.runtimeconfig.json
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\bin\Debug\net10.0\ConsoleApp-KT-oop-2.dll
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\bin\Debug\net10.0\ConsoleApp-KT-oop-2.pdb
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.AssemblyInfo.cs
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.dll
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\refint\ConsoleApp-KT-oop-2.dll
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.pdb
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ConsoleApp-KT-oop-2.genruntimeconfig.cache
+C:\Users\Chatterbox\Downloads\KT2_CSharp_Project\ConsoleApp-KT-oop-2\obj\Debug\net10.0\ref\ConsoleApp-KT-oop-2.dll
