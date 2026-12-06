@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\bin\Debug\net10.0\CinemaBooking.exe
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\bin\Debug\net10.0\CinemaBooking.deps.json
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\bin\Debug\net10.0\CinemaBooking.runtimeconfig.json
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\bin\Debug\net10.0\CinemaBooking.dll
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\bin\Debug\net10.0\CinemaBooking.pdb
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.AssemblyInfo.cs
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.dll
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\refint\CinemaBooking.dll
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.pdb
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\CinemaBooking.genruntimeconfig.cache
+C:\Users\Chatterbox\Downloads\CinemaBooking_KT3\CinemaBooking\obj\Debug\net10.0\ref\CinemaBooking.dll
