@@ -1,0 +1,14 @@
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\bin\Debug\net10.0\KT5_Generics.exe
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\bin\Debug\net10.0\KT5_Generics.deps.json
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\bin\Debug\net10.0\KT5_Generics.runtimeconfig.json
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\bin\Debug\net10.0\KT5_Generics.dll
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\bin\Debug\net10.0\KT5_Generics.pdb
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.AssemblyInfoInputs.cache
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.AssemblyInfo.cs
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.csproj.CoreCompileInputs.cache
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.dll
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\refint\KT5_Generics.dll
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.pdb
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\KT5_Generics.genruntimeconfig.cache
+C:\Users\Chatterbox\Downloads\KT5_Generics_VSCode\KT5_Generics\obj\Debug\net10.0\ref\KT5_Generics.dll
